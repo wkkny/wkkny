@@ -9,6 +9,7 @@ I'm a computer science student who likes building useful software and making it 
 
 ## Open-source contributions
 
+- [OWASP Nest](https://github.com/OWASP/Nest) — Fixed broken backend Docker builds by replacing an exact `postgresql16-client` pin with a minimum version, keeping the security floor. [Merged PR #5851](https://github.com/OWASP/Nest/pull/5851).
 - [Neuron](https://github.com/neuron-workspace/Neuron) — Added Node.js version configuration for contributors and npm, verified on Node 22. [Merged PR #68](https://github.com/neuron-workspace/Neuron/pull/68).
 
 ## Contact
